@@ -1,0 +1,35 @@
+{
+  "name": "lcv-trans-android",
+  "version": "1.0.0",
+  "description": "Android версия приложения ЛСВ-ТРАНС Ремонт форсунок",
+  "scripts": {
+    "build": "cd .. && npm run build",
+    "sync": "cd .. && npx cap sync android",
+    "open": "cd .. && npx cap open android",
+    "doctor": "cd .. && npx cap doctor"
+  },
+  "keywords": [
+    "android",
+    "capacitor",
+    "lcv-trans"
+  ],
+  "author": "ЛСВ-ТРАНС",
+  "license": "ISC"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
