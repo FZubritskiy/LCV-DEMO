@@ -68,3 +68,9 @@ npx cap open android
 
 
 
+
+
+
+
+
+

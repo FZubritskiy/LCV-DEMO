@@ -1,4 +1,4 @@
-import { Award, Users, Target, TrendingUp } from 'lucide-react'
+import { Award, Users, Target, TrendingUp, Globe } from 'lucide-react'
 
 function About() {
   return (
@@ -29,10 +29,23 @@ function About() {
                 Все работы по диагностике и ремонту форсунок Common Rail проводят специалисты, которые 
                 имеют высокую квалификацию, что подтверждено сертификатами.
               </p>
-              <p className="text-gray-600 text-lg leading-relaxed">
+              <p className="text-gray-600 text-lg leading-relaxed mb-4">
                 Мы предлагаем диагностику индуктивных и пьезофорсунок, ремонт форсунок Common Rail, 
                 экспресс-диагностику, а также поставляем запасные части для дизельных двигателей.
               </p>
+              <div className="flex items-center mt-6">
+                <Globe className="h-5 w-5 text-primary-600 mr-2" />
+                <span className="text-gray-600 text-lg">
+                  Сайт: <a 
+                    href="https://lcv-deisel.ru" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-primary-600 hover:text-primary-700 font-semibold transition-colors"
+                  >
+                    lcv-deisel.ru
+                  </a>
+                </span>
+              </div>
             </div>
             <div className="bg-white rounded-lg shadow-lg p-8">
               <h3 className="text-2xl font-semibold mb-6 text-gray-900">Наши ценности</h3>

@@ -72,3 +72,9 @@ npx cap sync android
 
 
 
+
+
+
+
+
+
